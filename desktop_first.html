@@ -1,0 +1,811 @@
+
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="x-apple-disable-message-reformatting" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="color-scheme" content="light dark" />
+        <meta name="supported-color-schemes" content="light dark" />
+        <title>Volkswagen</title>
+        <!--[if mso]>
+        <xml>
+            <o:OfficeDocumentSettings>
+                <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+        </xml>
+        <style type="text/css">
+            body, table, td, p, a, span, h1, h2, h3, h4, h5 {
+                font-family: Arial, Helvetica, sans-serif !important;
+            }
+        </style>
+        <![endif]-->
+        <style type="text/css">
+            /* FONTS */
+            
+            @media screen {
+                /* -- Light */
+                @font-face {
+                    font-family: "MyFont";
+                    font-weight: 100;
+                    src: url("https://cdn.volkswagen.es/repository/fonts/vwheadweb/vwheadweb-light.woff") format("woff"),
+                        url("https://cdn.volkswagen.es/repository/fonts/vwheadweb/vwheadweb-light.ttf") format("truetype");
+                }
+                /* -- Regular */
+                @font-face {
+                    font-family: "MyFont";
+                    font-weight: normal;
+                    src: url("https://cdn.volkswagen.es/repository/fonts/vwtextweb/vwtextweb-regular.woff") format("woff"),
+                        url("https://cdn.volkswagen.es/repository/fonts/vwtextweb/vwtextweb-regular.ttf") format("truetype");
+                }
+                /* -- Medium */
+                @font-face {
+                    font-family: "MyFont";
+                    font-weight: 500;
+                    src: url("https://cdn.volkswagen.es/repository/fonts/vwheadweb/vwheadweb-regular.woff") format("woff"),
+                        url("https://cdn.volkswagen.es/repository/fonts/vwheadweb/vwheadweb-regular.ttf") format("truetype");
+                }
+                /* -- Bold */
+                @font-face {
+                    font-family: "MyFont";
+                    font-weight: 700;
+                    src: url("https://cdn.volkswagen.es/repository/fonts/vwheadweb/vwheadweb-bold.woff") format("woff"),
+                        url("https://cdn.volkswagen.es/repository/fonts/vwheadweb/vwheadweb-bold.ttf") format("truetype");
+                }
+                /* -- ExtraBold */
+                @font-face {
+                    font-family: "MyFont";
+                    font-weight: 800;
+                    src: url("https://cdn.volkswagen.es/repository/fonts/vwheadweb/vwheadweb-extrabold.woff") format("woff"),
+                        url("https://cdn.volkswagen.es/repository/fonts/vwheadweb/vwheadweb-extrabold.ttf") format("truetype");
+                }
+            }
+
+            /* RESETS */
+            body {
+                -webkit-text-size-adjust: 100%;
+                -ms-text-size-adjust: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-font-smoothing: antialiased;
+                -moz-osx-font-smoothing: grayscale;
+                font-family: "MyFont", Arial, Helvetica, sans-serif;
+                min-width: 100%;
+                background-color: #ebebeb;
+            }
+            table {
+                border-spacing: 0;
+                border-collapse: collapse;
+                mso-table-lspace: 0;
+                mso-table-rspace: 0;
+            }
+            table td {
+                border-collapse: collapse;
+                mso-table-lspace: 0;
+                mso-table-rspace: 0;
+            }
+            h1, h2, h3, h4, h5, p, span, a, div, ul, li, tr, td {
+                padding: 0;
+                margin: 0;
+            }
+            body, p, a, span, h1, h2, h3, h4, h5 {
+                font-family: "MyFont", Arial, Helvetica, sans-serif !important;
+            }
+            img {
+                outline: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                text-decoration: none;
+                -ms-interpolation-mode: bicubic;
+            }
+            a {
+                text-decoration: none;
+            }
+            a:visited {
+                color: inherit;
+            }
+            strong {
+                font-weight: 700;
+                color: inherit;
+            }
+            b {
+                font-weight: 700;
+                color: inherit;
+            }
+            small {
+                font-weight: 100;
+                font-size: inherit;
+            }
+
+            /* GMAIL FIXES */
+            u + .body img ~ div div {
+                display: none !important;
+            }
+
+            /* VISITED LINKS FIXES */
+            /* -- Outlook visited links (blue) */
+            a:link, span.MsoHyperlink {
+                mso-style-priority: 99;
+                color: inherit !important;
+            }
+            a:visited, span.MsoHyperlinkFollowed {
+                mso-style-priority: 99;
+                color: inherit !important;
+            }
+            /* -- iOs visited links (blue) */
+            a[x-apple-data-detectors] {
+                color: inherit !important;
+                text-decoration: none !important;
+                font-size: inherit !important;
+                font-family: inherit !important;
+                font-weight: inherit !important;
+                line-height: inherit !important;
+            }
+
+            /* OTHER STYLES */
+            td.col {
+                display: block !important;
+                width: 100% !important;
+            }
+
+            
+            img.responsive-image {
+                width: 100% !important;
+            }
+
+            /* 600 RESET */
+            @media only screen and (min-width: 600px){
+                .mobile-to-top,
+                .mobile-to-bottom {
+                    direction: ltr !important;
+                }
+                body .container-responsive {width: 100% !important;height: auto;}
+                td.col { display: table-cell !important; }
+                td.col-auto { width: auto !important; }
+                td.col-20px { width: 20px !important; }
+                td.col-30px { width: 30px !important; }
+                td.col-5  { width: 5% !important; }
+                td.col-10 { width: 10% !important; }
+                td.col-15 { width: 15% !important; }
+                td.col-20 { width: 20% !important; }
+                td.col-25 { width: 25% !important; }
+                td.col-30 { width: 30% !important; }
+                td.col-35 { width: 35% !important; }
+                td.col-40 { width: 40% !important; }
+                td.col-45 { width: 45% !important; }
+                td.col-50 { width: 50% !important; }
+                td.col-55 { width: 55% !important; }
+                td.col-60 { width: 60% !important; }
+                td.col-65 { width: 65% !important; }
+                td.col-70 { width: 70% !important; }
+                td.col-75 { width: 75% !important; }
+                td.col-80 { width: 80% !important; }
+                td.col-85 { width: 85% !important; }
+                td.col-90 { width: 90% !important; }
+                td.col-95 { width: 95% !important; }
+                td.col-100 { width: 100% !important; }
+                body td .image-responsive *{
+                width: 100% !important;
+                height: auto; max-width: 100%; }
+                td.col-left { text-align: left !important; }
+                td.col-center { text-align: center !important; }
+                td.col-right { text-align: right !important; }
+
+               
+            }
+
+            /* DARK THEME */
+            @media (prefers-color-scheme: dark) {
+                body, th, td, h1, h2, h3, h4, div, p, a, a:visited { color:#FFFFFF !important; }
+                html, body, .main-table, .main-td, .keep-as-bg, .keep-as-bg * { background-color: #353535 !important; }
+                div, table, th, tr, td { background-color:#171717 !important; }
+            .secondary-bg, .secondary-bg div, 
+            .secondary-bg th, .secondary-bg tr, .secondary-bg td { background-color: #434343 !important; }
+
+            .contrast-bg, .contrast-bg div,
+            .contrast-bg th, .contrast-bg tr, .contrast-bg td { background-color: #000000 !important; }
+           
+            body[data-ogsc], body[data-ogsb],
+            [data-ogsc] body, [data-ogsb] body,
+            [data-ogsc] th, [data-ogsb] th,
+            [data-ogsc] td, [data-ogsb] td,
+            [data-ogsc] h1, [data-ogsb] h1,
+            [data-ogsc] h2, [data-ogsb] h2,
+            [data-ogsc] h3, [data-ogsb] h3,
+            [data-ogsc] h4, [data-ogsb] h4,
+            [data-ogsc] div, [data-ogsb] div,
+            [data-ogsc] p, [data-ogsb] p,
+            [data-ogsc] a, [data-ogsb] a,
+            [data-ogsc] a:visited, [data-ogsb] a:visited { color: #ffffff !important; }
+
+            html[data-ogsc], html[data-ogsb],
+            [data-ogsc] html, [data-ogsb] html,
+            body[data-ogsc], body[data-ogsb],
+            [data-ogsc] body, [data-ogsb] body,
+            [data-ogsc] .main-table, [data-ogsb] .main-table,
+            [data-ogsc] .main-td, [data-ogsb] .main-td,
+            [data-ogsc] .keep-as-bg, [data-ogsb] .keep-as-bg,
+            [data-ogsc] .keep-as-bg *, [data-ogsb] .keep-as-bg * { background-color: #363636 !important; }
+
+            [data-ogsc] div, [data-ogsb] div,
+            [data-ogsc] table, [data-ogsb] table,
+            [data-ogsc] th, [data-ogsb] th,
+            [data-ogsc] tr, [data-ogsb] tr,
+            [data-ogsc] td, [data-ogsb] td { background-color: #11192E !important;}
+
+            [data-ogsc] .secondary-bg, [data-ogsb] .secondary-bg,
+            [data-ogsc] .secondary-bg div, [data-ogsb] .secondary-bg div,
+            [data-ogsc] .secondary-bg th, [data-ogsb] .secondary-bg th,
+            [data-ogsc] .secondary-bg tr, [data-ogsb] .secondary-bg tr,
+            [data-ogsc] .secondary-bg td, [data-ogsb] .secondary-bg td { background-color: #404759 !important;}
+
+            [data-ogsc] .contrast-bg, [data-ogsb] .contrast-bg,
+            [data-ogsc] .contrast-bg div, [data-ogsb] .contrast-bg div,
+            [data-ogsc] .contrast-bg th, [data-ogsb] .contrast-bg th,
+            [data-ogsc] .contrast-bg tr, [data-ogsb] .contrast-bg tr,
+            [data-ogsc] .contrast-bg td, [data-ogsb] .contrast-bg td { background-color: #404759 !important; }
+            }
+        </style>
+    
+ <!--[if gte mso 9]><xml>
+      <o:OfficeDocumentSettings>
+        <o:AllowPNG/>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml><![endif]-->
+    <body topmargin="0" leftmargin="0" marginheight="0" marginwidth="0"
+    style="-webkit-font-smoothing: antialiased;width:100% !important; -webkit-text-size-adjust:none;" bgcolor="#E2E6EA">
+
+    <!--[if (gte mso 9)|(IE)]><table role="presentation" width="600" align="center" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+        <table role="presentation" class="main-table" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f4f4f4" style="width: 100%; background-color: #f4f4f4; border-collapse: collapse">
+            <tr>
+                <td align="center" class="main-td" valign="top" bgcolor="#f4f4f4" style="padding: 0; background-color: #f4f4f4">
+                    <!--[if mso]>
+                    <table role="presentation" width="600" align="center" cellpadding="0" cellspacing="0" border="0"><tr><td>
+                    <![endif]-->
+                    <table role="presentation" width="600" align="center" cellpadding="0" cellspacing="0" border="0"
+                    style="width: 100%; max-width: 600px; border-collapse: collapse"
+                    >
+                        <tr>
+                            <td align="center" valign="top" style="padding: 0; margin: 0">
+
+                            <!-- VIEW IN BROWSER -->
+                            <table class="container-responsive keep-as-bg" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#f4f4f4" style="background-color: #f4f4f4; width: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                <tr>
+                                    <td width="6%" style="width: 6%">&nbsp;</td>
+                                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                                    <td width="6%" style="width: 6%">&nbsp;</td>
+                                </tr>
+
+                                <!-- MAIN CONTENT -->
+                                <tr>
+                                    <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                    <td align="center" valign="top" style="padding: 0; margin: 0;">
+                                        <p style="color: #808890; font-size: 10px; line-height: 12px; mso-line-height-rule: exactly; font-family: 'MyFont', Arial, Helvetica, sans-serif; margin: 0; padding: 0;">
+                                            Si no visualizas correctamente este mensaje,
+                                            <a alias="Previsualizar mensaje" href="%%view_email_url%%" name="generico" target="_blank" style="text-decoration: underline; color: #808890; font-size: 10px; line-height: 12px; mso-line-height-rule: exactly; font-family: 'MyFont', Arial, Helvetica, sans-serif; margin: 0; padding: 0;">pulsa aqu&iacute;</a>.
+                                        </p>
+                                    </td>
+                                    <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                                    <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                </tr>
+                            </table>             
+                            
+                            <!--VIVELO / UNETE-->
+                            <table role="presentation" class="container-responsive" width="100%" cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#11192D" style="background-color: #11192D; color: #FFFFFF; width: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                    
+                                    <!-- MAIN CONTENT -->
+                                    <tr>
+                                        <td align="center" valign="top" style="padding: 0; margin: 0;">
+                                            <!-- %%[ IF @IsClubVW == "True" THEN ]%% -->
+                                            <table role="presentation" class="container-responsive" width="100%" cellpadding="0" cellspacing="0" border="0" 
+                                                style="width: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                               
+                                                <tr>
+                                                    <td class="col col-50" align="left" valign="center" class="image-responsive" width="100%"
+                                                        style="display: block; width: 262px; padding: 0; margin: 0;">
+                                                    <!-- IMAGE-->
+                                                     <img alt="Imagen Vivelo Volkswagen" width="262" style="
+                                                                    width:100%; max-width:262px; height:auto;"
+                                                            src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/img_vivelo_navidad02.png">
+                                                    </td>
+                                                    <td class="col col-50" align="left" valign="bottom" width="100%" style="display: block; width: 100%; padding: 0; margin: 0;">
+                                                        <table role="presentation" width="100%" cellpadding="0"
+                                                            cellspacing="0" border="0"
+                                                             style="width: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                            <tr>
+                                                                <td width="30" style="width: 30px">&nbsp;</td>
+                                                                <td height="30" style="height:30px; font-size:30px; line-height:30px;">&nbsp;</td>
+                                                                <td width="30" style="width: 30px">&nbsp;</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                                <td align="left" valign="top" style="padding: 0; margin: 0;">
+                                                                      <!-- IMAGE -->
+                                                                      
+                                                                      <a alias="Club Volkswagen" name="image" style="text-decoration: none;">
+                                                                        <img alt="Club Volkswagen" width="150" style="width: 150px;" src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/club_logo_dark.png" border="0">
+                                                                    </a>
+                                                                </td>
+                                                                <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td height="20" style="height:20px; font-size:20px; line-height:20px;">&nbsp;</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                                <td align="left" valign="top" style="padding: 0; margin: 0;">
+                                                                    <p
+                                                                        style="margin: 0; color: #FFFFFF !important; font-size: 18px; line-height: 22px; font-weight: normal; mso-line-height-rule: exactly; font-family: 'MyFont', Arial, Helvetica, sans-serif;">
+                                                                        <b> Por ser del Club siempre tienes algo nuevo
+                                                                            esperándote.</b> Entra a tu área de usuario y
+                                                                        descubre
+                                                                        las novedades y beneficios que aún no has
+                                                                        disfrutado.
+                                                                    </p>
+
+                                                                </td>
+                                                                <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td height="20" style="height:20px; font-size:20px; line-height:20px;">&nbsp;</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                                <td align="left" valign="middle" style="padding: 0; margin: 0;">
+                                                                    <!-- CTA -->
+                                                                    <!-- %%[ SET @ctaIniciaSesion = concat('https://www.volkswagen.es/es/clientes/mi-club-volkswagen.html/__app/login.app?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=cta&adpay=non-paid&adcr=cta-inicia-sesion&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '') ]%% -->
+                                                                    <a alias="Inicia Sesión" name="image" href="%%=redirectTo(@ctaIniciaSesion)=%%" style="text-decoration: none;">
+                                                                        <img alt="Inicia Sesión" width="140" style="width: 140px" src="https://crm.volkswagen.es/email/2026/marca/id_tiguan_teaser/img/cta_inicio_sesion.png">
+                                                                    </a>
+                                                                </td>
+                                                                <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td height="40" style="height: 40px; font-size: 40px; line-height: 40px;">&nbsp;
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                            <!-- %%[ ELSE ]%% -->
+                                            <table role="presentation" width="100%" class="container-responsive" cellpadding="0" cellspacing="0" border="0"
+                                                style="width: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                <tr>
+                                                    <td class="col col-50" align="left" valign="center" class="image-responsive" width="100%"
+                                                        style="display: block; width: 100%; padding: 0; margin: 0;">
+                                                        <!-- IMAGE -->
+                                                        <img alt="Imagen Unete Volkswagen"  width="262" style="width:100%; max-width:262px; height:auto;"
+                                                            src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/img_unete_navidad02.png">
+                                                    </td>
+                                                    <td class="col col-50" align="left" valign="bottom" width="100%" style="display: block; width: 100%; padding: 0; margin: 0;">
+                                                        <table role="presentation" width="100%" cellpadding="0"
+                                                            cellspacing="0" border="0"
+                                                             style="width: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                            <tr>
+                                                                <td width="30" style="width: 30px">&nbsp;</td>
+                                                                <td height="30" style="height:30px; font-size:30px; line-height:30px;">&nbsp;</td>
+                                                                <td width="30" style="width: 30px">&nbsp;</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                                <td align="left" valign="top" style="padding: 0; margin: 0;">
+                                                                    
+                                                                    <a alias="Club Volkswagen" name="image" style="text-decoration: none;">
+                                                                        <img alt="Club Volkswagen" width="150" style="width: 150px;" src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/club_logo_dark.png" border="0">
+                                                                    </a>
+                                                                </td>
+                                                                <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td height="20" style="height:20px; font-size:20px; line-height:20px;">&nbsp;</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                                <td align="left" valign="top" style="padding: 0; margin: 0;">
+                                                                    <p
+                                                                        style="margin: 0; color: #FFFFFF !important; font-size: 18px; line-height: 22px; font-weight: normal; mso-line-height-rule: exactly; font-family: 'MyFont', Arial, Helvetica, sans-serif;">
+                                                                        Formar parte del club <b>no cuesta nada y a cambio disfrutas de todo solo por ser cliente:</b> beneficios únicos, servicios exclusivos y experiencias inolvidables.
+                                                                    </p>
+                                                                </td>
+                                                                <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td height="20" style="height:20px; font-size:20px; line-height:20px;">&nbsp;</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                                <td align="left" valign="middle" style="padding: 0; margin: 0;">
+                                                                    <!-- CTA -->
+                                                                    <!-- %%[ SET @uneteCTA = concat('https://www.volkswagen.es/es/clientes/beneficios-club-volkswagen.html?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=cta&adpay=non-paid&adcr=unete-cta&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '#ofertas') ]%% -->        
+                                                                    <a alias="Únete club" href="%%=redirectTo(@uneteCTA)=%%">
+                                                                       <img src="https://crm.volkswagen.es/email/2026/marca/incapto/img/cta_unete.png" alt="Únete Club" width="217">
+                    
+                                                                    </a>
+                                                                </td>
+                                                                <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td height="40" style="height: 40px; font-size: 40px; line-height: 40px;">&nbsp;
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                            <!-- %%[ ENDIF ]%% -->
+                                        </td>
+                                    </tr>        
+                            </table> 
+
+                                
+                            
+                            </td>
+                        </tr>
+                        <!-- Bloque 2 columnas: titular + 2 cajas micros 80x80 + cta centrado - GRIS -->
+                        <tr>
+                            <td align="center" bgcolor="#ffffff">
+                                <table role="presentation" class="tablet-width-87" align="center" width="100%"
+                                    border="0" cellspacing="0" cellpadding="0" style="font-size: 0">
+                                    <!-- 2 columnas: 2 cajas -->
+                                    
+                                        <tr style="font-size: 0;">
+                                            <td align="center">
+                                                <!--[if (gte mso 9)|(IE)]><table role="presentation" border="0" cellspacing="0" cellpadding="0" align="center" style="display:inline-block;"><tr><td><![endif]-->
+                                                <table role="presentation" align="center" border="0" cellspacing="0"
+                                                    cellpadding="0" style="display:inline-block;">
+                                                    
+                                                        <tr>
+                                                            <td class="tablet-width-100" align="center" valign="top"
+                                                                width="272">
+                                                                <table role="presentation" class="tablet-width-100"
+                                                                    width="248" border="0" cellpadding="0"
+                                                                    cellspacing="0" align="center">
+                                                                    
+                                                                        <tr>
+                                                                            <td class="tablet-width-100 tablet-height-0"
+                                                                                bgcolor="#f7f8f8" width="248"
+                                                                                height="143" align="center"
+                                                                                style="border-radius: 12px;">
+                                                                                <table class="tablet-width-87"
+                                                                                    role="presentation" width="84%"
+                                                                                    border="0" cellspacing="0"
+                                                                                    cellpadding="0">
+                                                                                    
+                                                                                        <tr>
+                                                                                            <td height="20"
+                                                                                                style="font-size: 1px; line-height: 1px;">
+                                                                                                &nbsp;</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td align="center">
+                                                                                                <table
+                                                                                                    role="presentation"
+                                                                                                    class="tablet-width-100"
+                                                                                                    align="center"
+                                                                                                    width="95%"
+                                                                                                    border="0"
+                                                                                                    cellspacing="0"
+                                                                                                    cellpadding="0"
+                                                                                                    style="font-size: 0">
+                                                                                                    
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:center; color:#46536d ; font-size:20px; line-height:26px;">
+                                                                                                                <strong>Antes</strong>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                    
+                                                                                                </table>
+                                                                                            </td>
+                                                                                        </tr>
+
+                                                                                        <tr>
+                                                                                            <td align="left">
+                                                                                                <table
+                                                                                                    role="presentation"
+                                                                                                    class="tablet-width-100"
+                                                                                                    align="left"
+                                                                                                    width="95%"
+                                                                                                    border="0"
+                                                                                                    cellspacing="0"
+                                                                                                    cellpadding="0"
+                                                                                                    style="font-size: 0">
+                                                                                                    
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#46536d; font-size:15px; line-height:24px;">
+                                                                                                                <strong>Desde</strong>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#46536d; font-size:15px; line-height:24px;">
+                                                                                                                <span
+                                                                                                                    style="font-size: 24px; line-height: 29px;"><s>6,80</s></span><s>
+                                                                                                                    %&nbsp;TIN</s>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#46536d; font-size:15px; line-height:24px;">
+                                                                                                                <strong><span
+                                                                                                                        style="font-size: 24px; line-height: 29px;"><s>7,02</s></span><s>
+                                                                                                                        %&nbsp;TAE</s></strong>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#46536d; font-size:15px; line-height:24px;">
+                                                                                                                Con
+                                                                                                                nómina
+                                                                                                                domiciliada
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td width="520"
+                                                                                                                height="20"
+                                                                                                                style="font-size: 1px; line-height: 1px; border-bottom: 1px solid #ADB8C2;">
+                                                                                                                &nbsp;
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td width="520"
+                                                                                                                height="20"
+                                                                                                                style="font-size: 1px; line-height: 1px; ">
+                                                                                                                &nbsp;
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#46536d; font-size:15px; line-height:24px;">
+                                                                                                                <strong>Hasta</strong>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#46536d; font-size:15px; line-height:24px;">
+                                                                                                                <span
+                                                                                                                    style="font-size: 24px; line-height: 29px;"><s>7,80</s></span><s>
+                                                                                                                    %&nbsp;TIN</s>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#46536d; font-size:15px; line-height:24px;">
+                                                                                                                <strong><span
+                                                                                                                        style="font-size: 24px; line-height: 29px;"><s>8,09</s></span><s>
+                                                                                                                        %&nbsp;TAE</s></strong>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#46536d; font-size:15px; line-height:24px;">
+                                                                                                                Sin
+                                                                                                                nómina
+                                                                                                                domiciliada
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                    
+                                                                                                </table>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td width="520"
+                                                                                                height="20"
+                                                                                                style="font-size: 1px; line-height: 1px;">
+                                                                                                &nbsp;</td>
+                                                                                        </tr>
+                                                                                    
+                                                                                </table>
+                                                                            </td>
+                                                                        </tr>
+                                                                    
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td height="40"
+                                                                style="font-size: 1px; line-height: 1px;">&nbsp;
+                                                            </td>
+                                                        </tr>
+                                                    
+                                                </table>
+                                                <!--[if (gte mso 9)|(IE)]></td><td><![endif]-->
+                                                <table role="presentation" align="center" border="0" cellspacing="0"
+                                                    cellpadding="0" style="display:inline-block;">
+                                                    
+                                                        <tr>
+                                                            <td class="tablet-width-100" align="center" valign="top"
+                                                                width="272">
+                                                                <table role="presentation" class="tablet-width-100"
+                                                                    width="248" border="0" cellpadding="0"
+                                                                    cellspacing="0" align="center">
+                                                                    
+                                                                        <tr>
+                                                                            <td class="tablet-width-100 tablet-height-0"
+                                                                                bgcolor="#001391" width="248"
+                                                                                height="143" align="center"
+                                                                                style="border-radius: 12px;">
+                                                                                <table role="presentation"
+                                                                                    class="tablet-width-87"
+                                                                                    width="84%" border="0"
+                                                                                    cellspacing="0" cellpadding="0">
+                                                                                    
+                                                                                        <tr>
+                                                                                            <td height="20"
+                                                                                                style="font-size: 1px; line-height: 1px;">
+                                                                                                &nbsp;</td>
+
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td align="center">
+                                                                                                <table
+                                                                                                    role="presentation"
+                                                                                                    class="tablet-width-100"
+                                                                                                    align="center"
+                                                                                                    width="95%"
+                                                                                                    border="0"
+                                                                                                    cellspacing="0"
+                                                                                                    cellpadding="0"
+                                                                                                    style="font-size: 0">
+                                                                                                    
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:center; color:#ffffff ; font-size:28px; line-height:28px;">
+                                                                                                                <strong>Ahora</strong>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                    
+                                                                                                </table>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td align="left">
+                                                                                                <table
+                                                                                                    role="presentation"
+                                                                                                    class="tablet-width-100"
+                                                                                                    align="left"
+                                                                                                    width="95%"
+                                                                                                    border="0"
+                                                                                                    cellspacing="0"
+                                                                                                    cellpadding="0"
+                                                                                                    style="font-size: 0">
+                                                                                                    
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#ffffff; font-size:15px; line-height:24px;">
+                                                                                                                <strong>Desde</strong>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#ffffff; font-size:15px; line-height:24px;">
+                                                                                                                <span
+                                                                                                                    style="font-size: 24px; line-height: 29px;">6,30</span>
+                                                                                                                %&nbsp;TIN
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#ffffff; font-size:15px; line-height:24px;">
+                                                                                                                <strong><span
+                                                                                                                        style="font-size: 24px; line-height: 29px;">6,49</span>
+                                                                                                                    %&nbsp;TAE</strong>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#ffffff; font-size:15px; line-height:24px;">
+                                                                                                                Con
+                                                                                                                nómina
+                                                                                                                domiciliada
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td width="520"
+                                                                                                                height="20"
+                                                                                                                style="font-size: 1px; line-height: 1px; border-bottom: 1px solid #ffffff;">
+                                                                                                                &nbsp;
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td width="520"
+                                                                                                                height="20"
+                                                                                                                style="font-size: 1px; line-height: 1px; ">
+                                                                                                                &nbsp;
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#ffffff; font-size:15px; line-height:24px;">
+                                                                                                                <strong>Hasta</strong>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#ffffff; font-size:15px; line-height:24px;">
+                                                                                                                <span
+                                                                                                                    style="font-size: 24px; line-height: 29px;">7,30</span>
+                                                                                                                %&nbsp;TIN
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#ffffff; font-size:15px; line-height:24px;">
+                                                                                                                <strong><span
+                                                                                                                        style="font-size: 24px; line-height: 29px;">7,55</span>
+                                                                                                                    %&nbsp;TAE</strong>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td valign="top"
+                                                                                                                align="center"
+                                                                                                                style="font-family:Arial, Helvetica, sans-serif; text-align:left; color:#ffffff; font-size:15px; line-height:24px;">
+                                                                                                                Sin
+                                                                                                                nómina
+                                                                                                                domiciliada
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                    
+                                                                                                </table>
+                                                                                            </td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td width="520"
+                                                                                                height="20"
+                                                                                                style="font-size: 1px; line-height: 1px;">
+                                                                                                &nbsp;</td>
+                                                                                        </tr>
+                                                                                    
+                                                                                </table>
+                                                                            </td>
+                                                                        </tr>
+                                                                    
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td height="40"
+                                                                style="font-size: 1px; line-height: 1px;">&nbsp;
+                                                            </td>
+                                                        </tr>
+                                                    
+                                                </table>
+                                                <!--[if (gte mso 9)|(IE)]></td></tr></table><![endif]-->
+                                            </td>
+                                        </tr>
+
+                                       
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                    <!--[if mso]>
+                    </td></tr></table>
+                    <![endif]-->
+                </td>
+            </tr>
+        </table>
+    </body>

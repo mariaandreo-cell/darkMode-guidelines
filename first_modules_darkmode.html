@@ -127,6 +127,18 @@
                 mso-hide: all;
             }
 
+            .footer-fixed-color,
+            .footer-fixed-color * {
+                color: #001e50 !important;
+                -webkit-text-fill-color: #001e50 !important;
+            }
+
+            .siempre-contigo-color,
+            .siempre-contigo-color * {
+                color: #001e50 !important;
+                -webkit-text-fill-color: #001e50 !important;
+            }
+
             @media only screen and (max-width: 599px) {
                 .footer-desktop-image {
                     display: none !important;
@@ -139,9 +151,7 @@
             
             /* 600 RESET */
             @media only screen and (min-width: 600px){
-                td.col {
-                    display: table-cell !important;
-                }
+                td.col { display: table-cell !important;}
                 td.col-auto { width: auto !important; }
                 td.col-20px { width: 20px !important; }
                 td.col-30px { width: 30px !important; }
@@ -169,6 +179,9 @@
                 td.col-left { text-align: left !important; }
                 td.col-center { text-align: center !important; }
                 td.col-right { text-align: right !important; }
+                td.dir-mobile{ direction:rtl;}
+                td table.dir-mobile-reversed{ direction:ltr;}
+
             }
 
             /* DARK THEME */
@@ -211,6 +224,12 @@
                         -webkit-background-clip: text;
                         -webkit-text-fill-color: transparent;
                     }
+                }
+                .siempre-contigo-color,
+                .siempre-contigo-color * {
+                    color: #363128 !important;
+                    -webkit-text-fill-color: #363128 !important;
+                    background-color:  linear-gradient(90deg in oklch, #363128, #363128, #363128);
                 }
             }
           
@@ -376,7 +395,7 @@
                                                         <tr>
                                                             <td style="padding: 0; margin: 0;">&nbsp;</td>
                                                             <td align="center" valign="top" style="padding: 0; margin: 0;">
-                                                                <p class="text-dm" style="margin: 0; padding: 0; color: #001e50; font-weight: normal; font-size: 14px; line-height: 17px; font-family: 'MyFont', Arial, Helvetica, sans-serif; text-align: left;">
+                                                                <p class="footer-fixed-color" style="margin: 0; padding: 0; color: #001e50 !important; -webkit-text-fill-color: #001e50 !important; font-weight: normal; font-size: 14px; line-height: 17px; font-family: 'MyFont', Arial, Helvetica, sans-serif; text-align: left;">
                                                                     Siempre contigo,<br> <b>Team Volkswagen</b>
                                                                 </p>
                                                             </td>
@@ -543,7 +562,7 @@
                                                         <tr>
                                                             <td style="padding: 0; margin: 0;">&nbsp;</td>
                                                             <td align="center" valign="top" style="padding: 0; margin: 0;">
-                                                                <p style="margin: 0; padding: 0; color: #001e50; font-weight: normal; font-size: 14px; line-height: 17px; font-family: 'MyFont', Arial, Helvetica, sans-serif; text-align: left;">
+                                                                <p class="footer-fixed-color" style="margin: 0; padding: 0; color: #001e50 !important; -webkit-text-fill-color: #001e50 !important; font-weight: normal; font-size: 14px; line-height: 17px; font-family: 'MyFont', Arial, Helvetica, sans-serif; text-align: left;">
                                                                     Siempre contigo,<br> <b>Team Volkswagen</b>
                                                                 </p>
                                                             </td>
@@ -689,7 +708,10 @@
                                                                             <!-- version responsive-->
                                                                             <img class="footer-mobile-image" alt="Conducir es solo el principio" width="213" style="display: none; width: 100%; max-width: 213px; mso-hide: all;" src="img/registrado_mobile_footer.jpg" border="0">
                                                                         </td>
+                                                                
+                                                            
                                                                     </tr>
+                                                                    
                                                                 </table>
                                                             </td>
                                                             <td style="padding: 0; margin: 0;">&nbsp;</td>
@@ -720,6 +742,28 @@
                                                             <td height="20" style="height: 20px; font-size: 20px; line-height: 20px;">&nbsp;</td>
                                                             <td style="padding: 0; margin: 0;">&nbsp;</td>
                                                         </tr>
+                                                                    <tr>
+                                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                            <td align="center" valign="top" style="padding: 0; margin: 0;">
+                                                                <!--[if mso]>
+                                                                <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="false" stroke="false" style="width: 250px; height: 36px;">
+                                                                    <v:textbox inset="0,0,0,0">
+                                                                        <div class="siempre-contigo-color" style="color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 17px; mso-line-height-rule: exactly;">
+                                                                            Siempre contigo,<br>
+                                                                            <b>Team Volkswagen</b>
+                                                                        </div>
+                                                                    </v:textbox>
+                                                                </v:rect>
+                                                                <![endif]-->
+                                                                <!--[if !mso]><!-->
+                                                                <p class="siempre-contigo-color" style="margin: 0; padding: 0; color: #001e50; -webkit-text-fill-color: #001e50; font-weight: normal; font-size: 14px; line-height: 17px; font-family: 'MyFont', Arial, Helvetica, sans-serif; text-align: left;">
+                                                                    Siempre contigo,<br> <b>Team Volkswagen</b>
+                                                                </p>
+                                                               
+                                                                <!--<![endif]-->
+                                                            </td>
+                                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                        </tr>
                                                     </table>
                                                     <!-- %%[ ENDIF ]%% -->
                                                 </td>
@@ -731,6 +775,187 @@
                                     <td height="20" style="line-height: 1px">&nbsp;</td>
                                 </tr>
                             </table>
+
+                            <!-- APARTADO TITULO -->
+                            <table class="container-responsive keep-as-bg" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#f4f4f4" style="background-color: #f4f4f4; width: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                           <tr>
+                                                               <td width="6%" style="width: 6%">&nbsp;</td>
+                                                               <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                                                               <td width="6%" style="width: 6%">&nbsp;</td>
+                                                           </tr>
+                           
+                                                           <!-- MAIN CONTENT -->
+                                                           <tr>
+                                                               <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                               <td align="center" valign="top" style="padding: 0; margin: 0;">
+                                                                   <p style="color: #808890; font-size: 10px; line-height: 12px; mso-line-height-rule: exactly; font-family: 'MyFont', Arial, Helvetica, sans-serif; margin: 0; padding: 0;">
+                                                                    PRUEBA CON RTL Y LTR ORDEN COLUMNAS 
+                                                                   </p>
+                                                               </td>
+                                                               <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                           </tr>
+                                                           <tr>
+                                                               <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                               <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                                                               <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                                           </tr>
+                            </table>
+
+                            <!-- 2 COLUMNAS --> 
+                           <table role="presentation" width="100%" class="container-responsive" cellpadding="0" cellspacing="0" border="0" align="center" style="background-color:#ebe5dc;">
+                                <tr>
+                                    <td height="30" style="height: 30px; font-size: 30px; line-height: 30px;">&nbsp;</td>
+                                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                                </tr>
+                                <tr>
+                                    <td width="6%" style="line-height: 1px;">&nbsp;</td>
+                                    <!-- IMAGE -->
+
+                                    <td class="col col-50" align="center" valign="top" style="padding-top: 10px;">
+                                        <a alias="¿Cómo reservar esta experiencia?" name="image" href="%%=redirectTo(@urlImg01)=%%" style="text-decoration: none; ">
+                                            <img width="252" class="image-responsive" style=" width: 252px;  display: block; object-fit: cover;" src="https://crm.volkswagen.es/email/2026/marca/t_cross_tactics/img/img_escuela_cross.png" alt="¿Cómo reservar esta experiencia?">
+                                        </a>                                        
+                                    </td>
+                                <!-- 1 COL -->
+                                 <td class="col col-50" align="left" valign="bottom" width="100%" style="display: block; width: 100%; padding: 0; margin: 0;">
+                                    <table role="presentation" width="100%" cellpadding="0"
+                                        cellspacing="0" border="0"
+                                        style="width: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                        <tr>
+                                            <td height="15" style="height:15px; font-size:15px; line-height:15px;">&nbsp;</td>
+                                        </tr>
+                                        <!-- titulo-->
+                                        <tr>
+                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                            <td align="left" valign="top" style="padding: 0; margin: 0;">
+                                                <p
+                                                    style="margin: 0; color: #001E50; font-size: 20px; line-height: 24px; font-weight: 300; mso-line-height-rule: exactly; font-family: 'MyFont', Arial, Helvetica, sans-serif;">
+                                                    <b>Una sesión en la Escuela de Seguridad </b>de regalo
+                                                </p>
+                                            </td>
+                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                            <td height="15" style="height:15px; font-size:15px; line-height:15px;">&nbsp;</td>
+                                        </tr>
+                                        
+                                    <!-- texto-->
+                                         <tr>
+                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                            <td align="left" valign="top" style="padding: 0; margin: 0;">
+                                                <p
+                                                    style="margin: 0; color: #001E50; font-size: 16px; line-height: 22px; font-weight: normal; mso-line-height-rule: exactly; font-family: 'MyFont', Arial, Helvetica, sans-serif;">
+                                                    Si te unes al Club Volkswagen, tendrás esta experiencia para mejorar tus habilidades al volante incluida con tu nuevo T-Cross.               
+                                               </p>
+   
+                                            </td>
+                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                            <td height="20" style="height:20px; font-size:20px; line-height:20px;">&nbsp;</td>
+                                        </tr>
+                                        <!-- imagen-->
+                                        <tr>
+                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                            <td align="left" valign="middle" style="padding: 0; margin: 0;">
+                                                <!-- CTA -->
+                                                <!-- %%[ SET @ctaEscuelaSeguridad = concat('https://www.volkswagen.es/es/clientes/beneficios-club-volkswagen.html?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=cta&adpay=non-paid&adcr=cta-escuela-seguridad&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '') ]%% -->
+                                                <a alias="Descubre el T-Cross" name="image" href="%%=redirectTo(@ctaEscuelaSeguridad)=%%" style="text-decoration: none;">
+                                                    <img alt="Descubre el T-Cross" width="131" style="width: 131px" src="https://crm.volkswagen.es/email/2026/marca/t_cross_tactics/img/cta_descubre_mas.png">
+                                                </a>
+                                            </td>
+                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td width="6%" style="line-height: 1px;">&nbsp;</td>
+                                </tr>
+                                <tr>
+                                    <td height="30" style="height: 30px; font-size: 30px; line-height: 30px;">&nbsp;</td>
+                                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                                </tr>
+                              
+
+                                 <tr>
+                                    <td height="30" style="height: 30px; font-size: 30px; line-height: 30px;">&nbsp;</td>
+                                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                                </tr>
+                            </table> 
+
+                            <!-- 2 COLUMNAS REVERSED--> 
+                           <table role="presentation" width="100%" class="container-responsive dir-mobile" cellpadding="0" cellspacing="0" border="0" align="center" style="background-color:#ebe5dc;">
+                                <tr>
+                                    <td height="30" style="height: 30px; font-size: 30px; line-height: 30px;">&nbsp;</td>
+                                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                                </tr>
+                            <tr>
+                              <td width="6%" style="line-height: 1px;">&nbsp;</td>  
+                                <!-- 1 COL -->
+                                 <td class="col col-50" align="left" valign="bottom" width="100%" style="display: block; width: 100%; padding: 0; margin: 0;">
+                                    <table role="presentation" width="100%" cellpadding="0"
+                                        cellspacing="0" border="0"
+                                        style="width: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                        <tr>
+                                            <td height="15" style="height:15px; font-size:15px; line-height:15px;">&nbsp;</td>
+                                        </tr>
+                                        <!-- titulo-->
+                                        <tr>
+                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                            <td align="left" valign="top" style="padding: 0; margin: 0;">
+                                                <p
+                                                    style="margin: 0; color: #001E50; font-size: 20px; line-height: 24px; font-weight: 300; mso-line-height-rule: exactly; font-family: 'MyFont', Arial, Helvetica, sans-serif;">
+                                                    <b>Una sesión en la Escuela de Seguridad </b>de regalo
+                                                </p>
+                                            </td>
+                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                            <td height="15" style="height:15px; font-size:15px; line-height:15px;">&nbsp;</td>
+                                        </tr>
+                                        
+                                    <!-- texto-->
+                                         <tr>
+                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                            <td align="left" valign="top" style="padding: 0; margin: 0;">
+                                                <p
+                                                    style="margin: 0; color: #001E50; font-size: 16px; line-height: 22px; font-weight: normal; mso-line-height-rule: exactly; font-family: 'MyFont', Arial, Helvetica, sans-serif;">
+                                                    Si te unes al Club Volkswagen, tendrás esta experiencia para mejorar tus habilidades al volante incluida con tu nuevo T-Cross.               
+                                               </p>
+   
+                                            </td>
+                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                            <td height="20" style="height:20px; font-size:20px; line-height:20px;">&nbsp;</td>
+                                        </tr>
+                                        <!-- imagen-->
+                                        <tr>
+                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                            <td align="left" valign="middle" style="padding: 0; margin: 0;">
+                                                <!-- CTA -->
+                                                <!-- %%[ SET @ctaEscuelaSeguridad = concat('https://www.volkswagen.es/es/clientes/beneficios-club-volkswagen.html?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=cta&adpay=non-paid&adcr=cta-escuela-seguridad&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '') ]%% -->
+                                                <a alias="Descubre el T-Cross" name="image" href="%%=redirectTo(@ctaEscuelaSeguridad)=%%" style="text-decoration: none;">
+                                                    <img alt="Descubre el T-Cross" width="131" style="width: 131px" src="https://crm.volkswagen.es/email/2026/marca/t_cross_tactics/img/cta_descubre_mas.png">
+                                                </a>
+                                            </td>
+                                            <td style="padding: 0; margin: 0;">&nbsp;</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <!-- IMAGE -->
+                                <td class="col" align="center" valign="top" style="padding-top: 10px;">
+                                        <a alias="¿Cómo reservar esta experiencia?" name="image" href="%%=redirectTo(@urlImg01)=%%" style="text-decoration: none; ">
+                                            <img width="252" class="image-responsive" style=" width: 252px;  display: block; object-fit: cover;" src="https://crm.volkswagen.es/email/2026/marca/t_cross_tactics/img/img_escuela_cross.png" alt="¿Cómo reservar esta experiencia?">
+                                        </a>                                        
+                                </td> 
+                              <td width="6%" style="line-height: 1px;">&nbsp;</td>
+                            </tr>
+
+                                <tr>
+                                    <td height="30" style="height: 30px; font-size: 30px; line-height: 30px;">&nbsp;</td>
+                                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                                </tr>  
+                            </table> 
 
                             </td>
                         </tr>

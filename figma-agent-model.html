@@ -1,0 +1,413 @@
+<meta name="color-scheme" content="light dark" />
+<meta name="supported-color-schemes" content="light dark" />
+
+<!--[if mso]>
+<style type="text/css">
+  .dm-outer,
+  .dm-outer table,
+  .dm-outer td,
+  .dm-outer div { background-color: #000000 !important; }
+  .dm-content,
+  .dm-content table,
+  .dm-content td,
+  .dm-content div { background-color: #171717 !important; }
+  .dm-beige,
+  .dm-beige table,
+  .dm-beige td,
+  .dm-beige div { background-color: #2b2b2b !important; }
+  .dm-text,
+  .dm-text * { color: #ffffff !important; }
+</style>
+<![endif]-->
+
+<style>
+  table, td { border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; }
+  img { display: block; border: 0; outline: 0; text-decoration: none; -ms-interpolation-mode: bicubic; }
+  a { text-decoration: none; }
+  .gmail-force-light,
+  .gmail-exterior,
+  .gmail-beige,
+  .gmail-black,
+  .gmail-red { filter: none !important; }
+  .vw-text { font-family: Arial, Helvetica, sans-serif; }
+  .vw-head { font-family: Arial, Helvetica, sans-serif; font-weight: 800; }
+  .mobile-column { display: table-cell; }
+  .fluid { width: 100%; max-width: 100%; height: auto; }
+
+  /* Gmail: conservar el modo claro y los colores aprobados del frame. */
+  u + .body .gmail-force-light { background-color: #f4f4f4 !important; }
+  u + .body .gmail-force-light .gmail-exterior { background-color: #f4f4f4 !important; }
+  u + .body .gmail-force-light .gmail-beige { background-color: #ebe5dc !important; }
+  u + .body .gmail-force-light .gmail-black { background-color: #11192e !important; }
+  u + .body .gmail-force-light .gmail-red { background-color: #c90019 !important; }
+  u + .body .gmail-force-light table,
+  u + .body .gmail-force-light td,
+  u + .body .gmail-force-light div,
+  u + .body .gmail-force-light p,
+  u + .body .gmail-force-light a,
+  u + .body .gmail-force-light img { filter: none !important; }
+
+  @media only screen and (max-width: 600px) {
+    .email-shell { width: 100% !important; }
+    .mobile-column { display: block !important; width: 100% !important; }
+    .mobile-padding { padding-left: 6% !important; padding-right: 6% !important; }
+    .mobile-image { width: 100% !important; max-width: 100% !important; height: auto !important; }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .dm-outer,
+    .dm-outer table,
+    .dm-outer td,
+    .dm-outer div { background-color: #000000 !important; }
+    .dm-content,
+    .dm-content table,
+    .dm-content td,
+    .dm-content div { background-color: #171717 !important; }
+    .dm-beige,
+    .dm-beige table,
+    .dm-beige td,
+    .dm-beige div { background-color: #2b2b2b !important; }
+    .dm-text,
+    .dm-text * { color: #ffffff !important; }
+  }
+
+  /* Outlook Web / Outlook normal con indicador oscuro. */
+  [data-ogsc] .dm-outer,
+  [data-ogsb] .dm-outer,
+  [data-ogsc] .dm-outer table,
+  [data-ogsb] .dm-outer table,
+  [data-ogsc] .dm-outer td,
+  [data-ogsb] .dm-outer td,
+  [data-ogsc] .dm-outer div,
+  [data-ogsb] .dm-outer div { background-color: #000000 !important; }
+  [data-ogsc] .dm-content,
+  [data-ogsb] .dm-content,
+  [data-ogsc] .dm-content table,
+  [data-ogsb] .dm-content table,
+  [data-ogsc] .dm-content td,
+  [data-ogsb] .dm-content td,
+  [data-ogsc] .dm-content div,
+  [data-ogsb] .dm-content div { background-color: #171717 !important; }
+  [data-ogsc] .dm-beige,
+  [data-ogsb] .dm-beige,
+  [data-ogsc] .dm-beige td,
+  [data-ogsb] .dm-beige td,
+  [data-ogsc] .dm-beige div,
+  [data-ogsb] .dm-beige div { background-color: #2b2b2b !important; }
+  [data-ogsc] .dm-text,
+  [data-ogsb] .dm-text,
+  [data-ogsc] .dm-text *,
+  [data-ogsb] .dm-text * { color: #ffffff !important; }
+
+  @supports (-webkit-touch-callout: none) {
+    @media (prefers-color-scheme: dark) {
+      .gmail-force-light table,
+      .gmail-force-light td,
+      .gmail-force-light div,
+      .gmail-force-light p,
+      .gmail-force-light a { -webkit-text-fill-color: initial; }
+    }
+  }
+
+  /* Gmail siempre gana y conserva el modo claro, aunque el sistema esté oscuro. */
+  u + .body .gmail-force-light .dm-outer,
+  u + .body .gmail-force-light .dm-outer table,
+  u + .body .gmail-force-light .dm-outer td,
+  u + .body .gmail-force-light .dm-outer div { background-color: #f4f4f4 !important; }
+  u + .body .gmail-force-light .dm-content,
+  u + .body .gmail-force-light .dm-content table,
+  u + .body .gmail-force-light .dm-content td,
+  u + .body .gmail-force-light .dm-content div { background-color: #11192e !important; }
+  u + .body .gmail-force-light .dm-beige,
+  u + .body .gmail-force-light .dm-beige table,
+  u + .body .gmail-force-light .dm-beige td,
+  u + .body .gmail-force-light .dm-beige div { background-color: #ebe5dc !important; }
+</style>
+
+<body class="body gmail-force-light" style="margin: 0; padding: 0; width: 100%; background-color: #f4f4f4; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;">
+  <div class="gmail-exterior dm-outer" role="article" aria-roledescription="email" aria-label="Campana de Navidad Volkswagen" lang="es" style="width: 100%; background-color: #f4f4f4;">
+    <table class="gmail-exterior dm-outer" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f4f4f4" style="width: 100%; background-color: #f4f4f4;">
+      <tr>
+        <td align="center" valign="top" style="padding: 0;">
+          <!--[if mso]>
+          <table role="presentation" width="600" align="center" cellpadding="0" cellspacing="0" border="0">
+            <tr><td>
+          <![endif]-->
+          <table class="email-shell" role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" align="center" style="width: 100%; max-width: 600px;">
+
+            <!-- View in browser -->
+            <tr>
+              <td align="center" style="padding: 8px 6%; background-color: #f4f4f4;">
+                <a href="%%view_email_url%%" target="_blank" style="color: #808890; font-family: Arial, Helvetica, sans-serif; font-size: 11px; line-height: 14px;">Ver en el navegador</a>
+              </td>
+            </tr>
+
+            <!-- HEADER CLUB / NO CLUB -->
+            <tr>
+              <td align="center" style="padding: 0;">
+                %%[ IF @IsClubVW == "True" THEN ]%%
+                <table class="gmail-beige dm-beige" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ebe5dc" style="width: 100%; background-color: #ebe5dc;">
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td style="width: 6%;">&nbsp;</td>
+                    <td align="left" style="padding: 0;">
+                      <p class="vw-head" style="margin: 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 18px; line-height: 22px;">Club Volkswagen</p>
+                    </td>
+                    <td style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                </table>
+                %%[ ELSE ]%%
+                <table class="gmail-beige dm-beige" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ebe5dc" style="width: 100%; background-color: #ebe5dc;">
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td style="width: 6%;">&nbsp;</td>
+                    <td align="left" style="padding: 0;">
+                      <p class="vw-head" style="margin: 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 18px; line-height: 22px;">Volkswagen</p>
+                    </td>
+                    <td style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                </table>
+                %%[ ENDIF ]%%
+              </td>
+            </tr>
+
+            <!-- HERO -->
+            <tr>
+              <td align="center" style="padding: 0; background-color: #11192e;">
+                <table class="gmail-black dm-content" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#11192e" style="width: 100%; background-color: #11192e;">
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td style="width: 6%;">&nbsp;</td>
+                    <td align="center" style="padding: 80px 24px; background-color: #c90019;">
+                      <p class="vw-head" style="margin: 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 22px; line-height: 28px;">IMAGEN PRINCIPAL / HERO</p>
+                      <p class="vw-text" style="margin: 8px 0 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 16px;">Recurso indicado en el frame de Figma</p>
+                    </td>
+                    <td style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- INTRO -->
+            <tr>
+              <td align="center" style="padding: 0; background-color: #ebe5dc;">
+                <table class="gmail-beige dm-beige" role="presentation" width="88%" cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#ebe5dc" style="width: 88%; max-width: 528px; background-color: #ebe5dc;">
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td style="width: 6%;">&nbsp;</td>
+                    <td class="dm-text" align="center" style="padding: 24px 2%;">
+                      <p class="vw-text" style="margin: 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 30px; line-height: 34px;">Únete al Club y</p>
+                      <p class="vw-head" style="margin: 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 30px; line-height: 34px;">gana 200€ en combustible o carga</p>
+                      <p class="vw-text" style="margin: 20px 0 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 22px;">
+                        Porque sabemos que los pijamas y los calcetines siempre van bien. Pero lo que realmente quieres esta Navidad es poder estar cerca de los tuyos.
+                      </p>
+                      <p class="vw-text" style="margin: 10px 0 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 22px; font-weight: 700;">
+                        Por eso esta Navidad desde el Club Volkswagen sorteamos 50 bonos de 200€ en combustible o carga. ¡Solo estás a un click de registrarte y poder participar!
+                      </p>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin: 24px auto 0;">
+                        <tr>
+                          <td align="center" style="border: 1px solid #001e50; border-radius: 100px;">
+                            <a href="#" target="_blank" style="display: inline-block; padding: 10px 28px; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 18px; font-weight: 700;">Únete aquí</a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- PROMOCION -->
+            <tr>
+              <td align="center" style="padding: 0; background-color: #11192e;">
+                <table class="gmail-black dm-content" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#11192e" style="width: 100%; background-color: #11192e;">
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td style="width: 6%;">&nbsp;</td>
+                    <td align="center" style="padding: 24px 0;">
+                      <p class="vw-head dm-text" style="margin: 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 26px; line-height: 30px;">Este sorteo es para ti si piensas que...</p>
+                      <div style="height: 20px; line-height: 20px;">&nbsp;</div>
+                      <img class="mobile-image" src="img/cta_participa_lightmode.png" width="401" alt="Participa" style="width: 401px; max-width: 90%; height: auto;" />
+                    </td>
+                    <td style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- UNETE AL CLUB -->
+            <tr>
+              <td align="center" style="padding: 0; background-color: #11192e;">
+                <table class="dm-content" role="presentation" width="88%" cellpadding="0" cellspacing="0" border="0" align="center" style="width: 88%; max-width: 528px;">
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td style="width: 6%;">&nbsp;</td>
+                    <td>
+                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
+                        <tr>
+                          <td class="mobile-column" width="50%" valign="bottom" align="left" style="width: 50%; padding: 0;">
+                            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
+                              <tr>
+                                <td align="center" style="padding: 0 12px 16px 0;">
+                                  <div style="width: 100%; max-width: 278px; height: 300px; background-color: #c90019;">
+                                    <p class="vw-text" style="margin: 0; padding: 140px 12px 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 16px; text-align: center;">IMAGEN CLUB / UNETE</p>
+                                  </div>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                          <td class="mobile-column dm-text" width="50%" valign="middle" align="left" style="width: 50%; padding: 24px 0;">
+                            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
+                              <tr>
+                                <td align="left" style="padding: 0 0 16px 12px;">
+                                  <p class="vw-head" style="margin: 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 20px; line-height: 24px;">Club Volkswagen</p>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td align="left" style="padding: 0 0 16px 12px;">
+                                  <p class="vw-text" style="margin: 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 22px;">
+                                    Formar parte del club no <strong style="font-weight: 700;">cuesta nada y a cambio disfrutas de todo solo por ser cliente:</strong> beneficios únicos, servicios exclusivos y experiencias inolvidables.
+                                  </p>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td align="left" style="padding: 0 0 0 12px;">
+                                  <img src="img/cta_unete_light.png" width="347" alt="Unete al Club Volkswagen" style="width: 347px; max-width: 100%; height: auto;" />
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- FOOTER CLUB / NO CLUB -->
+            <tr>
+              <td align="center" style="padding: 0; background-color: #ebe5dc;">
+                %%[ IF @IsClubVW == "True" THEN ]%%
+                <table class="gmail-beige dm-beige" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ebe5dc" style="width: 100%; background-color: #ebe5dc;">
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td style="width: 6%;">&nbsp;</td>
+                    <td align="center" style="padding: 0;">
+                      <img class="mobile-image" src="img/registrado_desktop_footer.jpg" width="528" alt="Footer Club Volkswagen" style="width: 528px; max-width: 100%; height: auto;" />
+                    </td>
+                    <td style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                </table>
+                %%[ ELSE ]%%
+                <table class="gmail-beige dm-beige" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ebe5dc" style="width: 100%; background-color: #ebe5dc;">
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td style="width: 6%;">&nbsp;</td>
+                    <td align="center" style="padding: 0;">
+                      <img class="mobile-image" src="img/registrado_mobile_footer.jpg" width="528" alt="Footer Volkswagen" style="width: 528px; max-width: 100%; height: auto;" />
+                    </td>
+                    <td style="width: 6%;">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td height="15" style="height: 15px; font-size: 15px; line-height: 15px;">&nbsp;</td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                </table>
+                %%[ ENDIF ]%%
+                <table class="gmail-beige dm-beige" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ebe5dc" style="width: 100%; background-color: #ebe5dc;">
+                  <tr>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                    <td class="dm-text" align="left" style="padding: 20px 0 24px;">
+                      <p class="vw-text" style="margin: 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 20px;">Siempre contigo,</p>
+                      <p class="vw-text" style="margin: 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 20px; font-weight: 700;">Team Volkswagen</p>
+                      <p class="vw-text" style="margin: 16px 0 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 16px;">
+                        Consulta las <a href="#" target="_blank" style="color: #001e50; text-decoration: underline;">bases legales de la promocion</a> para mas informacion.
+                      </p>
+                    </td>
+                    <td width="6%" style="width: 6%;">&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+          </table>
+          <!--[if mso]>
+            </td></tr>
+          </table>
+          <![endif]-->
+        </td>
+      </tr>
+    </table>
+  </div>
+</body>
