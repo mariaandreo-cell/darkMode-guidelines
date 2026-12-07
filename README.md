@@ -19,6 +19,41 @@ etiquetas `<html>` ni `<head>`. Para indicar compatibilidad con modo claro y
 oscuro, incluye los metadatos `color-scheme` y `supported-color-schemes` con
 los valores `light dark`.
 
+## Datos que debe facilitar el usuario
+
+Antes de generar el email, el usuario debe proporcionar exactamente tres
+grupos de información. No empieces la conversión si falta alguno de los datos
+necesarios para evitar inventar contenido o enlaces.
+
+1. **Frame de Figma seleccionado**
+   - Indica el frame exacto que se utilizará como referencia.
+   - Facilita el nombre visible del frame y asegúrate de que está seleccionado
+     antes de ejecutar la generación.
+   - El nombre permite que el agente detecte el frame correcto y copie su
+     contenido, jerarquía, textos, alineación, columnas, espaciados y orden.
+   - No selecciones otro frame ni mezcles componentes de varios frames.
+
+2. **URL pública CRM de cada imagen**
+   - Facilita la ruta HTTPS completa que se utilizará en el atributo `src`,
+     por ejemplo:
+     `https://crm.volkswagen.es/email/2026/marca/campana/img/imagen.png`.
+   - Adjunta o identifica la URL correspondiente a hero, fondos, GIF, tarjetas,
+     logos, CTAs y recursos móvil/escritorio.
+   - No sustituyas imágenes por archivos locales ni inventes una ruta cuando no
+     exista una URL CRM aprobada.
+
+3. **Nombre de componentes y enlaces del frame padre**
+   - Facilita el nombre exacto de cada componente de Figma.
+   - Indica el enlace asociado en el frame padre para cada componente que sea
+     imagen o CTA.
+   - Separa claramente entre enlaces de imágenes y enlaces de botones.
+   - Usa esos nombres y URLs para crear las variables AMPscript necesarias,
+     por ejemplo `@heroImage`, `@ctaParticipa`, `@logoVWClubHeader` o
+     `@ctaUneteIntro`.
+   - Cada variable debe construirse con `concat(...)` y el enlace aprobado,
+     incluyendo campaña, país, idioma, publisher, adlid y parámetros
+     `adplt`, `format`, `adpay`, `adcr` y `adap` que correspondan al modelo.
+
 ## Contenido y bloques
 
 - Usa el frame indicado como referencia de contenido y diseño. Conserva los
@@ -107,6 +142,48 @@ No conviertas los comentarios condicionales en comentarios HTML normales.
 Para los estilos esenciales, prioriza atributos HTML y estilos inline
 compatibles con Outlook.
 
+## AMPscript
+
+- Los bloques, asignaciones y condicionales AMPscript deben escribirse como
+  comentarios HTML, conservando el texto AMPscript en su interior. No uses
+  líneas AMPscript sin envolverlas como comentario.
+- Ejemplo correcto:
+
+```html
+<!-- %%[
+SET @heroImage = concat(
+  'https://www.volkswagen.es/es.html',
+  '?adchan=em&country=ES&language=es&campaign=', @campaign,
+  '&publisher=VW&adpl=&adlid=', @adlid,
+  '&adplt=body&format=image&adpay=non-paid&adcr=hero-image&adap=SD|',
+  Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss")
+)
+]%% -->
+<a href="%%=redirectTo(@heroImage)=%%">
+  <img src="https://crm.volkswagen.es/email/2026/marca/campana/img/hero.png" alt="Hero" />
+</a>
+```
+
+- Los condicionales deben tener el formato comentado:
+
+```html
+<!-- %%[ IF @IsClubVW == "True" THEN ]%% -->
+<!-- contenido Club -->
+<!-- %%[ ELSE ]%% -->
+<!-- contenido No Club -->
+<!-- %%[ ENDIF ]%% -->
+```
+
+- Cada enlace aprobado del frame padre debe convertirse en una variable
+  AMPscript identificable, `@heroImage`, `@ctaParticipa`, `@ctaUneteIntro`,
+  `@logoVWClubHeader`, `@urlMiGuantera`, `@iniciaSesion` o el nombre acordado
+  para el componente concreto.
+- Las variables de imagen y CTA deben utilizarse en `href` mediante
+  `%%=redirectTo(@nombreVariable)=%%`.
+- El atributo `src` debe contener la URL HTTPS CRM aprobada.
+- No inventes enlaces, variables, IDs de bloques de contenido ni URLs CRM.
+  Si falta algún dato, indícalo para confirmar antes de entregar.
+
 ## Modo claro y oscuro
 
 Incluye los metadatos:
@@ -186,6 +263,14 @@ u + .body .gmail-force-light div { filter: none !important; }
 
 ## Revisión antes de entregar
 
+- Confirma que el usuario indicó el nombre exacto del frame y que ese frame fue
+  seleccionado antes de generar el HTML.
+- Confirma que los `src` son URLs HTTPS CRM aprobadas y que no se usaron
+  recursos locales como sustitución.
+- Confirma que los nombres de componentes de Figma y sus enlaces del frame
+  padre se utilizaron para crear las variables AMPscript correspondientes.
+- Confirma que todas las instrucciones AMPscript están envueltas en comentarios
+  HTML y que los condicionales `IF`, `ELSE` y `ENDIF` están balanceados.
 - Confirma que el frame utilizado es el que se especificó.
 - Comprueba que se mantienen los bloques fijos *view in browser*, header
   Club / No Club y footer Club / No Club, con sus fondos y condiciones

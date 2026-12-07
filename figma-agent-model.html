@@ -145,7 +145,7 @@
             <!-- HEADER CLUB / NO CLUB -->
             <tr>
               <td align="center" style="padding: 0;">
-                %%[ IF @IsClubVW == "True" THEN ]%%
+                <!-- %%[ IF @IsClubVW == "True" THEN ]%% -->
                 <table class="gmail-beige dm-beige" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ebe5dc" style="width: 100%; background-color: #ebe5dc;">
                   <tr>
                     <td width="6%" style="width: 6%;">&nbsp;</td>
@@ -155,7 +155,23 @@
                   <tr>
                     <td style="width: 6%;">&nbsp;</td>
                     <td align="left" style="padding: 0;">
-                      <p class="vw-head" style="margin: 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 18px; line-height: 22px;">Club Volkswagen</p>
+                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
+                        <tr>
+                          <td align="left" valign="middle">
+                            <!-- %%[ SET @logoVWClubHeader = concat('https://www.volkswagen.es/es/clientes/beneficios-club-volkswagen.html?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=Image&adpay=non-paid&adcr=logoVWClubHeader&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '') ]%% -->
+                            <a alias="Logo Volkswagen" name="image" href="%%=redirectTo(@logoVWClubHeader)=%%" style="text-decoration: none;">
+                              <img alt="Logo Volkswagen" width="170" style="width: 100%; max-width: 170px;" src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/logo_capsule_dark.png" />
+                            </a>
+                          </td>
+                          <td width="20" style="width: 20px;">&nbsp;</td>
+                          <td align="right" valign="middle">
+                            <!-- %%[ SET @urlMiGuantera = concat('https://www.volkswagen.es/es/clientes/mi-club-volkswagen.html?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=cta&adpay=non-paid&adcr=url-mi-guantera&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '') ]%% -->
+                            <a alias="Mi guantera digital" name="image" href="%%=redirectTo(@urlMiGuantera)=%%" style="text-decoration: none;">
+                              <img alt="Mi guantera digital" width="180" style="width: 100%; max-width: 180px;" src="https://crm.volkswagen.es/email/2026/marca/t_cross_tactics/img/cta_mi_guantera.png" />
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
                     </td>
                     <td style="width: 6%;">&nbsp;</td>
                   </tr>
@@ -165,7 +181,7 @@
                     <td width="6%" style="width: 6%;">&nbsp;</td>
                   </tr>
                 </table>
-                %%[ ELSE ]%%
+                <!-- %%[ ELSE ]%% -->
                 <table class="gmail-beige dm-beige" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ebe5dc" style="width: 100%; background-color: #ebe5dc;">
                   <tr>
                     <td width="6%" style="width: 6%;">&nbsp;</td>
@@ -175,7 +191,10 @@
                   <tr>
                     <td style="width: 6%;">&nbsp;</td>
                     <td align="left" style="padding: 0;">
-                      <p class="vw-head" style="margin: 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 18px; line-height: 22px;">Volkswagen</p>
+                      <!-- %%[ SET @urlHeaderNoClub = concat('https://www.volkswagen.es/es.html?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=image&adpay=non-paid&adcr=url-header-no-club&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '') ]%% -->
+                      <a alias="Volkswagen" name="image" href="%%=redirectTo(@urlHeaderNoClub)=%%" style="text-decoration: none;">
+                        <img alt="Volkswagen" width="100%" style="width: 100%; max-width: 600px;" src="https://crm.volkswagen.es/email/2026/marca/t_cross_tactics/img/header_capsule.png" />
+                      </a>
                     </td>
                     <td style="width: 6%;">&nbsp;</td>
                   </tr>
@@ -185,7 +204,7 @@
                     <td width="6%" style="width: 6%;">&nbsp;</td>
                   </tr>
                 </table>
-                %%[ ENDIF ]%%
+                <!-- %%[ ENDIF ]%% -->
               </td>
             </tr>
 
@@ -200,9 +219,11 @@
                   </tr>
                   <tr>
                     <td style="width: 6%;">&nbsp;</td>
-                    <td align="center" style="padding: 80px 24px; background-color: #c90019;">
-                      <p class="vw-head" style="margin: 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 22px; line-height: 28px;">IMAGEN PRINCIPAL / HERO</p>
-                      <p class="vw-text" style="margin: 8px 0 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 16px;">Recurso indicado en el frame de Figma</p>
+                    <td align="center" style="padding: 0; font-size: 0; line-height: 0;">
+                      <!-- %%[ SET @heroImage = concat('https://www.volkswagen.es/es.html?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=image&adpay=non-paid&adcr=hero-image&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '') ]%% -->
+                      <a alias="Cabecera" name="image" href="%%=redirectTo(@heroImage)=%%" style="text-decoration: none;">
+                        <img alt="Cabecera" width="600" style="width: 100%; max-width: 600px; height: auto;" src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/hero_gif_navidad.gif" border="0" />
+                      </a>
                     </td>
                     <td style="width: 6%;">&nbsp;</td>
                   </tr>
@@ -238,7 +259,10 @@
                       <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin: 24px auto 0;">
                         <tr>
                           <td align="center" style="border: 1px solid #001e50; border-radius: 100px;">
-                            <a href="#" target="_blank" style="display: inline-block; padding: 10px 28px; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 18px; font-weight: 700;">Únete aquí</a>
+                            <!-- %%[ SET @ctaUneteIntro = concat('https://www.volkswagen.es/es/clientes/mi-club-volkswagen.html/__app/login.app?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=cta&adpay=non-paid&adcr=cta-unete&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '') ]%% -->
+                            <a alias="Únete Aquí" name="image" href="%%=redirectTo(@ctaUneteIntro)=%%" target="_blank" style="display: inline-block; padding: 10px 28px; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 18px; font-weight: 700;">
+                              <img alt="Únete Aquí" width="126" style="width: 126px; max-width: 100%; height: auto;" src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/cta_unete_light.png" />
+                            </a>
                           </td>
                         </tr>
                       </table>
@@ -268,7 +292,16 @@
                     <td align="center" style="padding: 24px 0;">
                       <p class="vw-head dm-text" style="margin: 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 26px; line-height: 30px;">Este sorteo es para ti si piensas que...</p>
                       <div style="height: 20px; line-height: 20px;">&nbsp;</div>
-                      <img class="mobile-image" src="img/cta_participa_lightmode.png" width="401" alt="Participa" style="width: 401px; max-width: 90%; height: auto;" />
+                      <a alias="Cards Regalos VW" name="image" href="#" style="text-decoration: none;">
+                        <img class="mobile-image" src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/cards_navidad.gif" width="600" alt="Cards Regalos VW" style="width: 100%; max-width: 600px; height: auto;" />
+                      </a>
+                      <div style="height: 20px; line-height: 20px;">&nbsp;</div>
+                      <p class="vw-head dm-text" style="margin: 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 22px; line-height: 30px;">¡No te lo pierdas!</p>
+                      <div style="height: 20px; line-height: 20px;">&nbsp;</div>
+                      <!-- %%[ SET @ctaParticipa = concat('https://www.volkswagen.es/es/clientes/mi-club-volkswagen.html/__app/login.app?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=cta&adpay=non-paid&adcr=cta-participa&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '') ]%% -->
+                      <a alias="Participa aquí" name="image" href="%%=redirectTo(@ctaParticipa)=%%" style="text-decoration: none;">
+                        <img src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/cta_participa_capsule.png" width="135" alt="Participa aquí" style="width: 135px; max-width: 100%; height: auto;" />
+                      </a>
                     </td>
                     <td style="width: 6%;">&nbsp;</td>
                   </tr>
@@ -299,9 +332,11 @@
                             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
                               <tr>
                                 <td align="center" style="padding: 0 12px 16px 0;">
-                                  <div style="width: 100%; max-width: 278px; height: 300px; background-color: #c90019;">
-                                    <p class="vw-text" style="margin: 0; padding: 140px 12px 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 16px; text-align: center;">IMAGEN CLUB / UNETE</p>
-                                  </div>
+                                  <!-- %%[ IF @IsClubVW == "True" THEN ]%% -->
+                                  <img alt="Imagen Vívelo Volkswagen" width="262" style="width: 100%; max-width: 262px; height: auto;" src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/img_vivelo_navidad02.png" />
+                                  <!-- %%[ ELSE ]%% -->
+                                  <img alt="Imagen Únete Volkswagen" width="262" style="width: 100%; max-width: 262px; height: auto;" src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/img_unete_navidad02.png" />
+                                  <!-- %%[ ENDIF ]%% -->
                                 </td>
                               </tr>
                             </table>
@@ -310,19 +345,37 @@
                             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
                               <tr>
                                 <td align="left" style="padding: 0 0 16px 12px;">
-                                  <p class="vw-head" style="margin: 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 20px; line-height: 24px;">Club Volkswagen</p>
+                                  <a alias="Club Volkswagen" name="image" style="text-decoration: none;">
+                                    <img alt="Club Volkswagen" width="150" style="width: 150px;" src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/club_logo_dark.png" border="0" />
+                                  </a>
                                 </td>
                               </tr>
                               <tr>
                                 <td align="left" style="padding: 0 0 16px 12px;">
+                                  <!-- %%[ IF @IsClubVW == "True" THEN ]%% -->
+                                  <p class="vw-text" style="margin: 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 22px;">
+                                    <strong style="font-weight: 700;">Por ser del Club siempre tienes algo nuevo esperándote.</strong> Entra a tu área de usuario y descubre las novedades y beneficios que aún no has disfrutado.
+                                  </p>
+                                  <!-- %%[ ELSE ]%% -->
                                   <p class="vw-text" style="margin: 0; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 22px;">
                                     Formar parte del club no <strong style="font-weight: 700;">cuesta nada y a cambio disfrutas de todo solo por ser cliente:</strong> beneficios únicos, servicios exclusivos y experiencias inolvidables.
                                   </p>
+                                  <!-- %%[ ENDIF ]%% -->
                                 </td>
                               </tr>
                               <tr>
                                 <td align="left" style="padding: 0 0 0 12px;">
-                                  <img src="img/cta_unete_light.png" width="347" alt="Unete al Club Volkswagen" style="width: 347px; max-width: 100%; height: auto;" />
+                                  <!-- %%[ IF @IsClubVW == "True" THEN ]%% -->
+                                  <!-- %%[ SET @ctaIniciaSesion = concat('https://www.volkswagen.es/es/clientes/mi-club-volkswagen.html/__app/login.app?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=cta&adpay=non-paid&adcr=cta-inicia-sesion&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '') ]%% -->
+                                  <a alias="Inicia Sesión" name="image" href="%%=redirectTo(@ctaIniciaSesion)=%%" style="text-decoration: none;">
+                                    <img alt="Inicia Sesión" width="140" style="width: 140px;" src="https://crm.volkswagen.es/email/2026/marca/id_tiguan_teaser/img/cta_inicio_sesion.png" />
+                                  </a>
+                                  <!-- %%[ ELSE ]%% -->
+                                  <!-- %%[ SET @uneteCTA = concat('https://www.volkswagen.es/es/clientes/beneficios-club-volkswagen.html?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=cta&adpay=non-paid&adcr=unete-cta&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '#ofertas') ]%% -->
+                                  <a alias="Únete club" name="image" href="%%=redirectTo(@uneteCTA)=%%" style="text-decoration: none;">
+                                    <img alt="Únete Club" width="217" style="width: 217px; max-width: 100%; height: auto;" src="https://crm.volkswagen.es/email/2026/marca/incapto/img/cta_unete.png" />
+                                  </a>
+                                  <!-- %%[ ENDIF ]%% -->
                                 </td>
                               </tr>
                             </table>
@@ -344,7 +397,7 @@
             <!-- FOOTER CLUB / NO CLUB -->
             <tr>
               <td align="center" style="padding: 0; background-color: #ebe5dc;">
-                %%[ IF @IsClubVW == "True" THEN ]%%
+                <!-- %%[ IF @IsClubVW == "True" THEN ]%% -->
                 <table class="gmail-beige dm-beige" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ebe5dc" style="width: 100%; background-color: #ebe5dc;">
                   <tr>
                     <td width="6%" style="width: 6%;">&nbsp;</td>
@@ -354,7 +407,20 @@
                   <tr>
                     <td style="width: 6%;">&nbsp;</td>
                     <td align="center" style="padding: 0;">
-                      <img class="mobile-image" src="img/registrado_desktop_footer.jpg" width="528" alt="Footer Club Volkswagen" style="width: 528px; max-width: 100%; height: auto;" />
+                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
+                        <tr>
+                          <td align="left" valign="middle">
+                            <!-- %%[ SET @clubVwLogoFooter = concat('https://www.volkswagen.es/es/clientes/beneficios-club-volkswagen.html?adchan=em&country=ES&language=es&campaign=', @campaign, '&publisher=VW&adpl=&adlid=', @adlid, '&adplt=body&format=image&adpay=non-paid&adcr=club-vw-logo-footer&adap=SD|', Format(SystemDateToLocalDate(Now()), "dd/MM/yyyy HH:mm:ss"), '') ]%% -->
+                            <a alias="Club Volkswagen" name="image" href="%%=redirectTo(@clubVwLogoFooter)=%%" style="text-decoration: none;">
+                              <img alt="Club Volkswagen" width="170" style="width: 170px;" src="https://crm.volkswagen.es/email/2026/marca/navidad_26/img/logo_capsule_dark.png" border="0" />
+                            </a>
+                          </td>
+                          <td width="20" style="width: 20px;">&nbsp;</td>
+                          <td align="right" valign="middle">
+                            <p class="vw-head dm-text" style="margin: 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 17px; line-height: 20px; text-align: right;">Conducir es solo el principio</p>
+                          </td>
+                        </tr>
+                      </table>
                     </td>
                     <td style="width: 6%;">&nbsp;</td>
                   </tr>
@@ -364,7 +430,7 @@
                     <td width="6%" style="width: 6%;">&nbsp;</td>
                   </tr>
                 </table>
-                %%[ ELSE ]%%
+                <!-- %%[ ELSE ]%% -->
                 <table class="gmail-beige dm-beige" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ebe5dc" style="width: 100%; background-color: #ebe5dc;">
                   <tr>
                     <td width="6%" style="width: 6%;">&nbsp;</td>
@@ -374,7 +440,9 @@
                   <tr>
                     <td style="width: 6%;">&nbsp;</td>
                     <td align="center" style="padding: 0;">
-                      <img class="mobile-image" src="img/registrado_mobile_footer.jpg" width="528" alt="Footer Volkswagen" style="width: 528px; max-width: 100%; height: auto;" />
+                      <p class="vw-text dm-text" style="margin: 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 17px; text-align: left;">
+                        Siempre contigo,<br /><strong>Team Volkswagen</strong>
+                      </p>
                     </td>
                     <td style="width: 6%;">&nbsp;</td>
                   </tr>
@@ -384,7 +452,7 @@
                     <td width="6%" style="width: 6%;">&nbsp;</td>
                   </tr>
                 </table>
-                %%[ ENDIF ]%%
+                <!-- %%[ ENDIF ]%% -->
                 <table class="gmail-beige dm-beige" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ebe5dc" style="width: 100%; background-color: #ebe5dc;">
                   <tr>
                     <td width="6%" style="width: 6%;">&nbsp;</td>
@@ -392,7 +460,7 @@
                       <p class="vw-text" style="margin: 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 20px;">Siempre contigo,</p>
                       <p class="vw-text" style="margin: 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 20px; font-weight: 700;">Team Volkswagen</p>
                       <p class="vw-text" style="margin: 16px 0 0; color: #001e50; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 16px;">
-                        Consulta las <a href="#" target="_blank" style="color: #001e50; text-decoration: underline;">bases legales de la promocion</a> para mas informacion.
+                        Consulta las <a href="https://www.volkswagen.es/idhub/content/dam/onehub_pkw/importers/es/pdf/20261125_Bases-Legales-Promocion-CLUBVW_NAVIDAD2026.pdf" target="_blank" style="color: #001e50; text-decoration: underline;">bases legales de la promoción</a> para más información.
                       </p>
                     </td>
                     <td width="6%" style="width: 6%;">&nbsp;</td>
